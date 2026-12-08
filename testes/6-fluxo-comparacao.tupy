@@ -1,0 +1,13 @@
+real a, b, c
+
+ler(a)
+ler(b)
+ler(c)
+
+se ((a > b) e (a > c)):
+    escrever("A é o maior valor")
+senao:
+    se (b > c):
+        escrever("B é o maior valor")
+    senao:
+        escrever("C é o maior valor")

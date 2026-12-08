@@ -1,0 +1,7 @@
+inteiro a
+ler(a)
+
+se ((a mod 2) == 0):
+    escrever("Par")
+senao:
+    escrever("Ímpar")

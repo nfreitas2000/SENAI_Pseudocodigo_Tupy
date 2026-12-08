@@ -1,0 +1,8 @@
+cadeia nome, estadoCivil
+caracter sexo
+ler(nome, estadoCivil, sexo)
+
+se ((sexo == 'F') e (estadoCivil == "CASADA")):
+    escrever("Mulher e Casada")
+senao:
+    escrever("Outro")

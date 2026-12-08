@@ -1,0 +1,14 @@
+logico valorUm <- falso
+logico valorDois <- falso;
+
+se valorUm e valorDois:
+    escrever("Ambos são verdadeiros");
+senao se não valorUm e nao valorDois:
+    escrever("Ambos são falsos");
+senao:
+    se valorUm == verdadeiro e valorDois == falso:
+        escrever("O valor 1 é VERDADEIRO e o valor 2 é FALSO");
+    senao se valorUm == falso e valorDois == verdadeiro:
+        escrever("O valor 1 é FALSO e o valor 2 é VERDADEIRO");
+    senao:
+        escrever("Inválido");

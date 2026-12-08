@@ -1,0 +1,5 @@
+real a, b, c
+ler (a, b, c)
+real soma <- a + b
+se (soma < c):
+    escrever(soma)

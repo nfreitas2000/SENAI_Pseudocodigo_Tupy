@@ -1,0 +1,10 @@
+real a;
+
+ler(a)
+
+se a > 0.0:
+    escrever(a * 2.0)
+senao se a < 0.0:
+    escrever(a * 3.0)
+senao:
+    escrever("Valor inserido inválido")

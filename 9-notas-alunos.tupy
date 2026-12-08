@@ -1,0 +1,14 @@
+real nota;
+cadeia situacao;
+ler(nota)
+
+se ((nota >= 7.0) e (nota <= 10.0)):
+    situacao <- "Aprovado";
+senao se ((nota >= 5.0) e (nota <= 6.9)):
+    situacao <- "Recuperação";
+senao se ((nota < 5.0) e (nota >= 0.0)):
+    situacao <- "Reprovado";
+senao:
+    situacao <- "Nota inválida"
+    
+escrever(situacao)

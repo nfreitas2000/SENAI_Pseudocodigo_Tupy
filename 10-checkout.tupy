@@ -1,0 +1,9 @@
+real valorTotal, valorFinal;
+ler(valorTotal);
+
+se (valorTotal > 100.00):
+    valorFinal <- valorTotal * 0.9;
+senao se (valorTotal <=100.00):
+    valorFinal <- valorTotal * 0.95;
+
+escrever("R$" + valorFinal)

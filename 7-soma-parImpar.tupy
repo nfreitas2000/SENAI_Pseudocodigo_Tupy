@@ -1,0 +1,7 @@
+real numero;
+ler(numero);
+
+se (numero mod 2 == 0.0):
+    escrever(numero + 5);
+senao:
+    escrever(numero + 8);

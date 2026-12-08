@@ -1,0 +1,28 @@
+cadeia S <- "MUNDO"
+escrever(S)
+
+inteiro ano <- 8000
+inteiro mes <- 8
+inteiro dia <- 11
+inteiro cubo <- 3
+
+escrever(ano, mes, dia, cubo)
+
+real compras <- 8.000
+real desconto <- 0.88
+real bala <- 1.11
+real jujuba <- 3.00
+
+escrever(compras, desconto, bala, jujuba)
+
+caracter sexo <- 'M'
+caracter primeiraletra <- 'Y'
+caracter sangue <- 'A'
+caracter cod <- 'Z'
+
+escrever(sexo, primeiraletra, sangue, cod)
+
+cadeia vazia <- "" #comentario
+cadeia somarOuJuntar <- "A" + "B"
+cadeia diferente <- ("Isso" " e " "aquilo")
+cadeia oQueEhIsso <- "Isso ou \"aquilo\"?"
